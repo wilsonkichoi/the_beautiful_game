@@ -1,0 +1,55 @@
+[project]
+name = "the-beautiful-game"
+version = "0.1.0"
+description = "AI agent for soccer analytics using AWS AgentCore Runtime"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.12"
+dependencies = [
+    "boto3",
+    "streamlit",
+    "python-dotenv",
+    "pydantic",
+    "pytest",
+    "click", # For CLI tools
+    "pytz>=2025.2",
+    "strands-agents>=0.1.0",  # Strands framework for AI agents
+    "bedrock-agentcore",  # AWS Bedrock AgentCore SDK
+    "bedrock-agentcore-starter-toolkit",  # AgentCore deployment toolkit
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pytest-mock",
+    "black",
+    "ruff",
+    "mypy",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py", "*_test.py"]
+addopts = "-v --tb=short"
+
+[tool.black]
+line-length = 88
+target-version = ['py312']
+
+[tool.ruff]
+line-length = 88
+target-version = "py312"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = [
+    "black>=25.9.0",
+    "mypy>=1.18.2",
+    "ruff>=0.13.2",
+]

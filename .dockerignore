@@ -1,0 +1,113 @@
+# Docker ignore file for Streamlit App
+
+# Git
+.git
+.gitignore
+.gitattributes
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+env/
+venv/
+ENV/
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Testing
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+*.log
+test_output/
+.mypy_cache/
+.ruff_cache/
+tests/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# Documentation (most markdown files not needed in container)
+*.md
+!README.md
+docs/
+
+# AWS and Infrastructure
+.aws/
+infrastructure/
+stacks/
+cdk.out/
+cdk.json
+.cdk.staging/
+cdk-outputs.json
+
+# Data files (not needed in container)
+data/
+*.pdf
+*.csv
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db
+*.bak
+*.tmp
+
+# Kiro
+.kiro/
+
+# AgentCore (not needed in Streamlit container)
+agentcore/
+
+# Lambda functions (not needed in Streamlit container)
+lambda_functions/
+
+# Generated diagrams
+generated-diagrams/
+
+# Scripts (not needed in production)
+scripts/
+
+# Cache directories
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# IMPORTANT: Include required directories
+!src/
+!src/**/*.py
+!streamlit_app/
+!streamlit_app/**/*.py

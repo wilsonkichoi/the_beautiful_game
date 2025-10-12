@@ -1,0 +1,12 @@
+# Lambda function dependencies for PDF processing
+# These will be bundled with the Lambda deployment package
+
+# AWS SDK (included in Lambda runtime, but specifying for local testing)
+boto3>=1.34.0
+botocore>=1.34.0
+
+# Data validation
+pydantic>=2.5.0
+
+# Timezone support for PDT timestamps
+pytz>=2025.2

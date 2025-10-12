@@ -1,0 +1,79 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Environment and credential files
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+*.env
+
+# AWS credentials and config
+.aws/
+aws-credentials.json
+credentials.json
+
+# AgentCore deployment details (contains account-specific ARNs)
+agentcore/agent_details.json
+agentcore/.bedrock_agentcore.yaml
+agentcore/runtime_config.json
+agentcore/src/  # Copied from ../src during deployment
+agentcore/Dockerfile
+
+# Kiro spec files (may contain deployment-specific data)
+.kiro/specs/
+
+# API keys and secrets
+api-keys.json
+secrets.json
+config/secrets/
+
+# CDK generated files and outputs
+cdk.out/
+cdk.context.json
+
+# CDK outputs - NEVER commit (contains AWS account/resource info)
+# Even though these are "just identifiers", they reveal:
+# - AWS account structure
+# - Resource naming patterns
+# - Deployment details
+*-outputs.json
+outputs.json
+cdk-outputs.json
+infrastructure/outputs.json
+
+# CDK context - may contain account IDs
+cdk.context.json
+
+# Local development files
+local-config.json
+dev-settings.json
+
+# Test data and outputs
+test-outputs/
+test_output/
+*.test.json
+test-results/
+extracted_games.json
+
+# Logs
+*.log
+logs/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db

@@ -1,0 +1,30 @@
+# AgentCore Runtime Dependencies
+# Python 3.12+ required
+
+# AWS Bedrock AgentCore SDK (official)
+bedrock-agentcore
+
+# Bedrock AgentCore Starter Toolkit (for local testing and deployment)
+bedrock-agentcore-starter-toolkit
+
+# Strands AI framework for agent implementation
+strands-agents
+
+# AWS SDK for Bedrock and DynamoDB access
+boto3
+botocore
+
+# Data validation and models
+pydantic>=2.5.0
+
+# Environment variable management
+python-dotenv>=1.0.0
+
+# Timezone support
+pytz>=2025.2
+
+# CLI tools
+click
+
+# YAML parsing
+pyyaml
